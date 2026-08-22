@@ -1,0 +1,87 @@
+schema_version: "1.0"
+purpose: "Privacy-safe template for a governed Microsoft Fabric Data Agent release"
+
+identity:
+  workspace_name: null
+  data_agent_name: null
+  semantic_model_name: null
+  upstream_source_names: []
+  report_names: []
+  published_runtime_name: null
+
+authorization:
+  inspect: false
+  edit_semantic_model: false
+  edit_prep_for_ai: false
+  refresh_agent_metadata: false
+  edit_agent_instructions: false
+  publish: false
+  share: false
+  trigger_workflow: false
+
+business_contract:
+  purpose: null
+  personas: []
+  supported_questions: []
+  refusal_boundaries: []
+  default_filters: []
+  canonical_metrics: []
+  supported_grains: []
+  unsupported_grains: []
+  time_axes: []
+  security_roles: []
+  action_boundary: "read-only analytics"
+
+instruction_artifacts:
+  semantic_custom_instructions:
+    intended_hash: null
+    live_hash: null
+    verified: false
+  datasource_snapshot_instructions:
+    live_hash: null
+    matches_semantic: false
+  data_agent_instructions:
+    intended_hash: null
+    draft_hash: null
+    published_hash: null
+    verified: false
+
+metadata_parity:
+  status: "not_verified"
+  tables_selected: null
+  fields_selected: null
+  measures_selected: null
+  missing_objects: []
+  stale_objects: []
+  lineage_mismatches: []
+  selection_mismatches: []
+
+query_health:
+  status: "not_verified"
+  dimension_smoke_test: null
+  canonical_kpi_test: null
+  blank_or_invalid_test: null
+  relationship_slice_test: null
+  security_test: null
+
+release_suite:
+  name: null
+  version: null
+  evidence_timestamp: null
+  fixed_or_reviewed_percent: 70
+  dynamic_percent: 20
+  adversarial_percent: 10
+  pass: 0
+  fail: 0
+  not_executed_or_not_verified: 0
+
+release:
+  status: "not_verified"
+  backup_retained: false
+  draft_matches_intended: false
+  published_matches_intended: false
+  fresh_runtime_tested: false
+  rollback_ready: false
+
+open_risks: []
+

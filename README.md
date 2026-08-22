@@ -43,6 +43,8 @@ The design reuses common concepts while keeping the two business areas separate 
 | Browse the business metric families | [`docs/metric-catalog.md`](docs/metric-catalog.md) |
 | Review architecture choices and trade-offs | [`docs/architecture-decisions.md`](docs/architecture-decisions.md) |
 | See deployment, reliability, security, and ownership | [`docs/operations-and-delivery.md`](docs/operations-and-delivery.md) |
+| Build and harden a governed Fabric Data Agent | [`docs/fabric-data-agent-playbook.md`](docs/fabric-data-agent-playbook.md) |
+| Design an oracle-backed Agent release suite | [`docs/fabric-data-agent-release-testing.md`](docs/fabric-data-agent-release-testing.md) |
 | Check what was observed versus proposed | [`docs/evidence-register.md`](docs/evidence-register.md) |
 | Prepare for a project walkthrough | [`docs/interview-guide.md`](docs/interview-guide.md) |
 
@@ -107,9 +109,13 @@ See [architecture decisions](docs/architecture-decisions.md) for alternatives an
 | [`docs/metric-catalog.md`](docs/metric-catalog.md) | Metric families and calculation intent |
 | [`docs/architecture-decisions.md`](docs/architecture-decisions.md) | Decisions, alternatives, and trade-offs |
 | [`docs/operations-and-delivery.md`](docs/operations-and-delivery.md) | Deployment, reliability, security, ownership, and scaling |
+| [`docs/fabric-data-agent-playbook.md`](docs/fabric-data-agent-playbook.md) | End-to-end Data Agent build framework and lessons from two supply-chain domains |
+| [`docs/fabric-data-agent-release-testing.md`](docs/fabric-data-agent-release-testing.md) | Release gates, golden-suite lifecycle, scoring, and defect triage |
 | [`docs/evidence-register.md`](docs/evidence-register.md) | Source and confidence level for each claim |
 | [`model/model-summary.yaml`](model/model-summary.yaml) | Privacy-safe, machine-readable model summary |
 | [`samples/dax-patterns.md`](samples/dax-patterns.md) | Generic DAX examples using fabricated objects |
+| [`samples/data-agent-instruction-templates.md`](samples/data-agent-instruction-templates.md) | Reusable Prep for AI and Data Agent instruction templates |
+| [`samples/data-agent-build-manifest.yaml`](samples/data-agent-build-manifest.yaml) | Privacy-safe release manifest template |
 | [`scripts/validate_portfolio.py`](scripts/validate_portfolio.py) | Automated structure, link, syntax, and privacy checks |
 
 ## Evidence and limits
